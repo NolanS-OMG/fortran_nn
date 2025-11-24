@@ -1,0 +1,14 @@
+name = "nn_scratch_frotran"
+version = "0.1.0"
+license = "license"
+author = "Nolan Ashcraft"
+maintainer = "nolan1scott3@gmail.com"
+description = "Implementación simple de una red neuronal con lectura de datos HDF5."
+
+[build]
+auto-executables = true
+auto-tests = true
+auto-examples = true
+
+[install]
+library = false
