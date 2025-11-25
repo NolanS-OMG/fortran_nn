@@ -9,6 +9,7 @@ description = "Implementación simple de una red neuronal con lectura de datos H
 auto-executables = true
 auto-tests = true
 auto-examples = true
+commit = "local_v0.1.1" # <--- ¡CLAVE A AÑADIR!
 
 [install]
 library = false
