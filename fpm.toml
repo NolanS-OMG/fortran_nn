@@ -14,4 +14,4 @@ auto-examples = true
 library = false
 
 [dependencies]
-h5fortran = { git = "https://github.com/geospace-code/h5fortran.git", tag = "v1.2.0" }
+h5fortran = { git = "https://github.com/geospace-code/h5fortran.git", branch = "main" }

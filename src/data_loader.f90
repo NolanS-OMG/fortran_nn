@@ -4,8 +4,7 @@ MODULE data_loader_module
     ! Dependencia de h5fortran
     ! =========================================================
     ! Usamos los módulos específicos para lectura de reales e enteros.
-    USE h5fortran_real, ONLY: h5read_real
-    USE h5fortran_int,  ONLY: h5read_int
+    USE h5fortran, ONLY: h5read_real, h5read_int
     
     IMPLICIT NONE
     PUBLIC :: load_spiral_data
